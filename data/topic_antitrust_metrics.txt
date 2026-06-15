@@ -1,0 +1,30 @@
+Slide 1 - Title
+Antitrust Metrics: HHI Thresholds and Filing Triggers
+
+Slide 2 - HHI Basics
+- Herfindahl-Hirschman Index (HHI) equals the sum of squared market shares.
+- Example: shares 40, 30, 20, 10 gives HHI = 3000.
+- Higher values imply stronger concentration.
+
+Slide 3 - US DOJ/FTC Screening Signals
+- Unconcentrated market: HHI below 1500.
+- Moderately concentrated: HHI 1500 to 2500.
+- Highly concentrated: HHI above 2500.
+- In highly concentrated markets, large post-merger deltas trigger deeper review.
+
+Slide 4 - EU Merger Regulation (EUMR)
+- Filing can be mandatory when turnover thresholds are met at EU and member-state level.
+- Even below standard thresholds, referral mechanisms can trigger review for problematic deals.
+- Quantitative concentration metrics (including HHI) support risk triage but do not replace legal threshold tests.
+
+Slide 5 - US HSR Act Triggers
+- Transactions above annually adjusted size-of-transaction thresholds may require HSR filing.
+- Additional size-of-person tests can apply for mid-range transactions.
+- Waiting periods and second requests materially affect deal timelines.
+
+Slide 6 - Practical Compliance Checklist
+1) Compute pre- and post-merger HHI for each relevant market definition.
+2) Assess concentration deltas and unilateral/coordinated effects indicators.
+3) Validate EUMR jurisdictional tests and possible referrals.
+4) Validate HSR size-of-transaction and size-of-person tests.
+5) Build remedy strategy and litigation-risk scenarios.

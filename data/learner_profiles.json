@@ -1,0 +1,28 @@
+{
+  "xp": 120,
+  "streak": 3,
+  "achievements": {
+    "first-quiz": true,
+    "streak-3": true,
+    "quiz-complete": false,
+    "streak-7": false,
+    "ai-tamer": false,
+    "polyglot": false,
+    "socratic": false,
+    "perfectionist": false
+  },
+  "mistakes": [
+    {
+      "question": "Which of these is NOT a primitive data type in Python?",
+      "selected": "str",
+      "correct": "matrix",
+      "lectureTitle": "MIT CS 6.100L Lecture 1 — What is Computation?"
+    },
+    {
+      "question": "What is the primary difference between declarative and imperative knowledge?",
+      "selected": "Declarative is compiled; imperative is interpreted.",
+      "correct": "Declarative describes what is true; imperative describes the steps to compute it.",
+      "lectureTitle": "MIT CS 6.100L Lecture 1 — What is Computation?"
+    }
+  ]
+}

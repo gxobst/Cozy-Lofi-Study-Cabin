@@ -1,0 +1,25 @@
+# Cognitive Science
+
+## Memory Systems
+Working memory has limited capacity (7±2 items). Long-term memory is effectively unlimited but requires proper encoding and retrieval cues.
+
+## Ebbinghaus Forgetting Curve
+Memory decay follows an exponential curve. Without review, ~60% is forgotten within 1 hour, ~80% within 24 hours. Spaced repetition at increasing intervals combats this decay.
+
+## Retrieval Practice
+Active recall (testing yourself) is more effective than passive re-reading. Each successful retrieval strengthens the memory trace and slows future decay.
+
+## Desirable Difficulties
+Learning conditions that introduce challenges (spacing, interleaving, generation effects) produce better long-term retention despite feeling harder during study.
+
+## Metacognition
+Awareness of your own knowledge state is crucial. The "illusion of competence" occurs when familiarity is mistaken for mastery. Self-testing reveals actual understanding.
+
+## Dual Coding Theory
+Information is processed through both visual and verbal channels. Combining text with relevant diagrams produces stronger memory traces than either alone.
+
+## Cognitive Load Theory
+Working memory has limited capacity. Instruction should minimize extraneous load, manage intrinsic load, and optimize germane load for schema construction.
+
+## Elaborative Interrogation
+Asking "why" and "how" questions while studying creates deeper semantic connections. Explaining concepts in your own words reveals gaps in understanding.

@@ -1,0 +1,25 @@
+# International Compliance
+
+## HGB §248 German Accounting
+Self-created intangible assets may be capitalized under German Commercial Code (HGB) §248. This differs from US GAAP which generally requires expensing of internally developed intangibles.
+
+## US GAAP vs IFRS
+US GAAP is rules-based with detailed guidance. IFRS is principles-based requiring professional judgment. Key differences include LIFO inventory (allowed in GAAP, prohibited in IFRS) and development costs (expensed in GAAP, may be capitalized in IFRS).
+
+## Pension Accounting
+Defined benefit pension obligations require discount rate assumptions. IAS 19 requires using high-quality corporate bond rates. Underfunded pensions create balance sheet liabilities affecting leverage ratios.
+
+## Revenue Recognition
+IFRS 15 and ASC 606 converged on five-step revenue recognition model: identify contract, identify performance obligations, determine transaction price, allocate price, recognize when satisfied.
+
+## Transfer Pricing
+Cross-border transactions between related entities must use arm's length pricing. OECD guidelines provide methods: CUP, resale price, cost plus, TNMM, profit split. Documentation requirements vary by jurisdiction.
+
+## SOX Compliance
+Sarbanes-Oxley Act Section 404 requires management assessment and auditor attestation of internal controls over financial reporting. Deficiencies classified as control, significant, or material weakness.
+
+## VAT and Indirect Taxes
+Value-added tax applies at each production/distribution stage. EU VAT rules differ for B2B vs B2C, digital services, and cross-border transactions. Reverse charge mechanism applies to certain B2B services.
+
+## Trade Compliance
+Export controls (EAR, ITAR) restrict technology transfers. Sanctions programs (OFAC) prohibit transactions with designated entities. Classification (ECCN) determines licensing requirements.

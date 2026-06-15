@@ -1,0 +1,53 @@
+# Python Computer Science Lecture Notes
+
+## 1) Object-Oriented Programming in Python
+Python OOP centers on classes, instances, state, and behavior. A `class` defines structure, while object instances bind concrete values at runtime. Good design keeps invariants close to data and exposes stable methods.
+
+### Key OOP components
+- Constructor lifecycle: `__new__` allocates, `__init__` initializes.
+- Representation dunder methods: `__repr__` for developer-focused diagnostics, `__str__` for user-facing display.
+- Collection protocols: `__len__`, `__iter__`, `__contains__`.
+- Ordering and hashing: `__eq__`, `__lt__`, `__hash__`.
+- Context protocol: `__enter__`, `__exit__` for deterministic resource handling.
+
+### Dunder method design rule
+If a class implements one side of a protocol, implement the companion behavior to preserve expectations. Example: if `__eq__` changes identity semantics, review `__hash__` for dictionary/set correctness.
+
+## 2) Recursion and Base Cases
+Recursion decomposes a problem into smaller subproblems. Every recursive function must have:
+1. Base case (termination)
+2. Recursive step (strict progress toward base case)
+
+Without a base case, Python eventually raises `RecursionError` due to call stack exhaustion.
+
+### Example: factorial with explicit base case
+```python
+def factorial(n: int) -> int:
+    if n < 0:
+        raise ValueError("n must be non-negative")
+    if n in (0, 1):
+        return 1
+    return n * factorial(n - 1)
+```
+
+### Practical recursion guidance
+- Validate inputs before recursive descent.
+- Measure recursion depth risk for production workloads.
+- Prefer iterative formulations when depth can grow with user-controlled input.
+
+## 3) Big-O Time and Space Complexity
+Complexity should include both time and auxiliary memory:
+- `O(1)`: constant-time dictionary lookup average case.
+- `O(n)`: linear scan over list.
+- `O(n log n)`: comparison sort average complexity.
+- `O(n^2)`: nested loops over same collection.
+
+### Space complexity patterns
+- Iterative sum loop: time `O(n)`, auxiliary space `O(1)`.
+- Recursive traversal with depth `d`: extra space `O(d)` due to call stack.
+- Naive recursive Fibonacci: time exponential `O(2^n)`, stack `O(n)`.
+
+## 4) Exam-style checks
+- Identify base case and prove it is reachable.
+- Distinguish object identity (`is`) vs value equality (`==`).
+- Explain why generators can reduce peak memory compared with materialized lists.

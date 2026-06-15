@@ -1,0 +1,45 @@
+# Cloud Architecture Technical Brief
+
+## Distributed Caching Patterns
+1. Cache-aside: application checks cache first, then source of truth, then writes back to cache.
+2. Read-through: cache layer fetches from origin automatically on miss.
+3. Write-through: writes are synchronously committed to cache and backing store.
+4. Write-behind: cache acknowledges write first and flushes asynchronously.
+
+Operational concerns:
+- Consistency: stale reads under eventual consistency must be bounded by TTL strategy.
+- Stampede prevention: request coalescing, jittered TTL, and single-flight locks.
+- Multi-region coherence: active-active topologies need conflict handling and invalidation channels.
+
+## Horizontal Auto-Scaling
+Auto-scaling should be driven by queue depth, p95 latency, and CPU saturation instead of CPU only.
+
+Recommended control loop:
+- Scale out when p95 latency breaches SLO for N consecutive windows.
+- Scale in only after cooldown and sustained under-utilization.
+- Protect stateful dependencies with connection budgets.
+
+Failure prevention:
+- Prefer idempotent workers and at-least-once-safe handlers.
+- Use partition-aware keys to avoid hot shards.
+- Keep warm pools to reduce cold start spikes.
+
+## SRE and Cascading Failures
+Typical cascade sequence:
+1. Partial dependency slowdown increases retry volume.
+2. Retry storm amplifies load and saturates thread pools.
+3. Timeouts increase, upstream services shed traffic incorrectly.
+4. User-visible outage propagates across domains.
+
+Mitigations:
+- Retry budgets, exponential backoff, and hedging only for idempotent reads.
+- Circuit breakers with half-open probing.
+- Bulkheads for isolation between workloads.
+- Graceful degradation paths and feature flags.
+- Error budgets tied to release gates.
+
+## Runbook Checklist
+- Confirm blast radius and dependency graph.
+- Freeze non-essential deploys.
+- Activate pre-approved traffic shaping policy.
+- Validate recovery with SLO burn-rate dashboards.
